@@ -81,6 +81,12 @@ h2 { color: var(--gold); font-size: 30px; margin: 40px 0 16px; }
 .feature { background: var(--card); border-radius: 16px; padding: 16px 18px; border: 1px solid #3c2f80; }
 .feature b { color: var(--gold); }
 
+.note { font-size: 15px !important; margin-top: 14px !important; opacity: .85; }
+.video { display: flex; justify-content: center; }
+.video video { width: 320px; max-width: 86vw; aspect-ratio: 9 / 16; border-radius: 22px; border: 3px solid var(--gold-dark); box-shadow: 0 12px 30px rgba(0,0,0,.45); background: #000; }
+.gallery { display: flex; gap: 14px; overflow-x: auto; padding: 4px 2px 14px; scroll-snap-type: x mandatory; }
+.gallery img { flex: 0 0 auto; width: 210px; max-width: 58vw; border-radius: 18px; border: 2px solid var(--gold-dark); scroll-snap-align: start; }
+
 .btn {
   display: inline-block; background: linear-gradient(#4fd17b, #2e9d57); color: #fff; text-decoration: none;
   padding: 12px 26px; border-radius: 14px; font-size: 20px; box-shadow: 0 4px 0 #1f6b3b;
