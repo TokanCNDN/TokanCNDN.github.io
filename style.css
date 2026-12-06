@@ -102,3 +102,30 @@ footer a { color: var(--muted); }
 
 /* Seçili olmayan dilin yazıları gizlenir (öğelerin kendi görünüm düzeni bozulmaz) */
 html[lang="tr"] [data-lang="en"], html[lang="en"] [data-lang="tr"] { display: none !important; }
+
+/* ── Aydınlık tema (ana siteyle ortak "theme" seçimi; lang.js uygular) ── */
+.theme-btn { font-size: 15px; line-height: 1; padding: 4px 9px !important; }
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg: #f7f4ff;
+  --bg2: #ebe4ff;
+  --card: #ffffff;
+  --gold: #8a5a00;
+  --gold-dark: #d2a54a;
+  --text: #1d1546;
+  --muted: #5a5180;
+  --blue: #1279a0;
+}
+:root[data-theme="light"] .hero h1 { color: #6b3fd1; text-shadow: 0 3px 0 #e3d9ff; }
+:root[data-theme="light"] .brand,
+:root[data-theme="light"] h2,
+:root[data-theme="light"] .game h3,
+:root[data-theme="light"] .feature b { color: #6b3fd1; }
+:root[data-theme="light"] .game { background: linear-gradient(160deg, #ffffff, #f1ecff); }
+:root[data-theme="light"] .badge { background: #ece4ff; color: #6b3fd1; }
+:root[data-theme="light"] .feature,
+:root[data-theme="light"] .doc { border-color: #ddd2ff; }
+:root[data-theme="light"] .btn.off { background: linear-gradient(#8f84cf, #6b60ad); box-shadow: 0 4px 0 #4b4182; }
+:root[data-theme="light"] .shots img,
+:root[data-theme="light"] .gallery img,
+:root[data-theme="light"] .video video { box-shadow: 0 12px 30px rgba(60,40,120,.18); }
