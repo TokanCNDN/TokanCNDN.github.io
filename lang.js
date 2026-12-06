@@ -49,4 +49,28 @@
     }
     mark();
   });
+  // Ekran görüntüsüne tıklayınca büyük göster (oklar / klavye ile gez, dışına tıklayınca kapan)
+  document.addEventListener("DOMContentLoaded", function () {
+    var imgs = Array.prototype.slice.call(document.querySelectorAll(".gallery img"));
+    if (!imgs.length) return;
+    var box = null, idx = 0;
+    function show(i) { idx = (i + imgs.length) % imgs.length; box.querySelector("img").src = imgs[idx].src; }
+    function close() { if (box) { box.remove(); box = null; document.removeEventListener("keydown", key); } }
+    function key(e) { if (e.key === "Escape") close(); else if (e.key === "ArrowRight") show(idx + 1); else if (e.key === "ArrowLeft") show(idx - 1); }
+    imgs.forEach(function (im, i) {
+      im.addEventListener("click", function () {
+        box = document.createElement("div");
+        box.className = "lightbox";
+        box.innerHTML = '<button class="lb-prev" aria-label="Previous">‹</button><img alt=""><button class="lb-next" aria-label="Next">›</button><button class="lb-close" aria-label="Close">✕</button>';
+        box.addEventListener("click", function (e) {
+          if (e.target.classList.contains("lb-prev")) show(idx - 1);
+          else if (e.target.classList.contains("lb-next")) show(idx + 1);
+          else if (e.target.tagName !== "IMG") close();
+        });
+        document.body.appendChild(box);
+        document.addEventListener("keydown", key);
+        show(i);
+      });
+    });
+  });
 })();
