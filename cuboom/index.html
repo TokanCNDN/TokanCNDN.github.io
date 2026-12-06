@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Cuboom – Cute Block Puzzle</title>
   <meta name="description" content="Cuboom: a colorful block puzzle game with cute animal blocks, chain bombs, power-ups, daily challenges, puzzles and surprise boxes. Coming soon to Google Play.">
+  <meta name="theme-color" content="#090a0b">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Cuboom – Cute Block Puzzle">
   <meta property="og:description" content="Cute animal blocks, chain bombs, huge combos and surprise boxes. Coming soon to Google Play.">
@@ -18,7 +19,10 @@
 <body>
   <div class="wrap">
     <header>
-      <a class="brand" href="../index.html">Tokan Forge</a>
+      <a class="brand" href="../index.html" aria-label="Tokan Forge">
+        <span class="brand-mark"><img class="only-dark" src="../logo-mark-dark.png" alt=""><img class="only-light" src="../logo-mark.png" alt=""></span>
+        <span class="brand-copy"><strong>TOKAN</strong><span>FORGE</span></span>
+      </a>
       <div class="langs">
         <button data-l="tr" onclick="setLang('tr')">TR</button>
         <button data-l="en" onclick="setLang('en')">EN</button>
@@ -26,54 +30,75 @@
     </header>
 
     <section class="hero">
-      <img class="logo" src="../img/cuboom-logo.png" alt="Cuboom">
-      <p data-lang="tr">Sevimli hayvan bloklarını tahtaya yerleştir, satır ve sütunları doldurup patlat, zincirleme bombalarla dev kombolar yap!</p>
-      <p data-lang="en">Place cute animal blocks on the board, fill rows and columns to blast them, and set off chain bombs for huge combos!</p>
-      <p style="margin-top:24px">
-        <span class="btn off" data-lang="tr">Google Play'de çok yakında</span>
-        <span class="btn off" data-lang="en">Coming soon to Google Play</span>
-      </p>
-      <p class="note" data-lang="tr">Ücretsiz • Android • Şu an test aşamasında</p>
-      <p class="note" data-lang="en">Free • Android • Currently in testing</p>
+      <div>
+        <p class="kicker" data-lang="tr">Tokan Forge / Oyun 01</p>
+        <p class="kicker" data-lang="en">Tokan Forge / Game 01</p>
+        <img class="logo" src="../img/cuboom-logo.png" alt="Cuboom">
+        <p data-lang="tr">Sevimli hayvan bloklarını tahtaya yerleştir, satır ve sütunları doldurup patlat, zincirleme bombalarla dev kombolar yap!</p>
+        <p data-lang="en">Place cute animal blocks on the board, fill rows and columns to blast them, and set off chain bombs for huge combos!</p>
+        <div class="actions">
+          <span class="btn off" data-lang="tr">Google Play'de çok yakında</span>
+          <span class="btn off" data-lang="en">Coming soon to Google Play</span>
+          <p class="note" data-lang="tr">Ücretsiz • Android • Şu an test aşamasında</p>
+          <p class="note" data-lang="en">Free • Android • Currently in testing</p>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="label"><span>ANDROID</span><span>2026</span></div>
+        <img class="shot" src="../img/shots/shot-2.jpg" alt="">
+        <img class="icon" src="../img/cuboom-icon.png" alt="">
+      </div>
     </section>
 
-    <h2 data-lang="tr">Tanıtım videosu</h2>
-    <h2 data-lang="en">Trailer</h2>
-    <div class="video">
-      <video controls playsinline preload="none" poster="../media/cuboom-poster.jpg">
-        <source src="../media/cuboom-trailer.mp4" type="video/mp4">
-      </video>
-    </div>
+    <section class="section">
+      <p class="kicker" data-lang="tr">İzle</p>
+      <p class="kicker" data-lang="en">Watch</p>
+      <h2 data-lang="tr">Tanıtım videosu</h2>
+      <h2 data-lang="en">Trailer</h2>
+      <div class="video">
+        <video controls playsinline preload="none" poster="../media/cuboom-poster.jpg">
+          <source src="../media/cuboom-trailer.mp4" type="video/mp4">
+        </video>
+      </div>
+    </section>
 
-    <h2 data-lang="tr">Ekran görüntüleri</h2>
-    <h2 data-lang="en">Screenshots</h2>
-    <div class="gallery">
-      <img src="../img/shots/shot-1.jpg" alt="Cuboom screenshot 1" loading="lazy">
-      <img src="../img/shots/shot-2.jpg" alt="Cuboom screenshot 2" loading="lazy">
-      <img src="../img/shots/shot-3.jpg" alt="Cuboom screenshot 3" loading="lazy">
-      <img src="../img/shots/shot-4.jpg" alt="Cuboom screenshot 4" loading="lazy">
-      <img src="../img/shots/shot-5.jpg" alt="Cuboom screenshot 5" loading="lazy">
-      <img src="../img/shots/shot-6.jpg" alt="Cuboom screenshot 6" loading="lazy">
-    </div>
+    <section class="section">
+      <p class="kicker" data-lang="tr">Göz at</p>
+      <p class="kicker" data-lang="en">Take a look</p>
+      <h2 data-lang="tr">Ekran görüntüleri</h2>
+      <h2 data-lang="en">Screenshots</h2>
+      <div class="gallery">
+        <img src="../img/shots/shot-1.jpg" alt="Cuboom screenshot 1" loading="lazy">
+        <img src="../img/shots/shot-2.jpg" alt="Cuboom screenshot 2" loading="lazy">
+        <img src="../img/shots/shot-3.jpg" alt="Cuboom screenshot 3" loading="lazy">
+        <img src="../img/shots/shot-4.jpg" alt="Cuboom screenshot 4" loading="lazy">
+        <img src="../img/shots/shot-5.jpg" alt="Cuboom screenshot 5" loading="lazy">
+        <img src="../img/shots/shot-6.jpg" alt="Cuboom screenshot 6" loading="lazy">
+      </div>
+    </section>
 
-    <h2 data-lang="tr">Özellikler</h2>
-    <h2 data-lang="en">Features</h2>
-    <div class="features" data-lang="tr">
-      <div class="feature"><b>4 oyun modu</b><br>Klasik, Süreli, Günlük Görev ve Bulmaca bölümleri.</div>
-      <div class="feature"><b>Zincirleme bombalar</b><br>Bombaları patlat, kombolarla puanını katla.</div>
-      <div class="feature"><b>Sürpriz kutusu</b><br>Oynadıkça dolar: buzlu, bombalı ve kilitli bloklar açılır, sonra ödül kutuları gelir.</div>
-      <div class="feature"><b>Güçlendiriciler</b><br>Çekiç, Karıştır, Geri Al ve Döndürme ile zor anlardan kurtul.</div>
-      <div class="feature"><b>Günlük ödüller</b><br>Her gün yeni görev ve hatırlatma, kaçırma!</div>
-      <div class="feature"><b>7 dil</b><br>Türkçe, English, Español, Deutsch, Français, Português, Italiano.</div>
-    </div>
-    <div class="features" data-lang="en">
-      <div class="feature"><b>4 game modes</b><br>Classic, Timed, Daily Challenge and Puzzle levels.</div>
-      <div class="feature"><b>Chain bombs</b><br>Blow up bombs and multiply your score with combos.</div>
-      <div class="feature"><b>Surprise box</b><br>Fills up as you play: unlock ice, bomb and locked blocks, then reward boxes.</div>
-      <div class="feature"><b>Power-ups</b><br>Hammer, Shuffle, Undo and Rotate get you out of tight spots.</div>
-      <div class="feature"><b>Daily rewards</b><br>A new challenge and a friendly reminder every day.</div>
-      <div class="feature"><b>7 languages</b><br>Türkçe, English, Español, Deutsch, Français, Português, Italiano.</div>
-    </div>
+    <section class="section">
+      <p class="kicker" data-lang="tr">Oyunda neler var</p>
+      <p class="kicker" data-lang="en">What's inside</p>
+      <h2 data-lang="tr">Özellikler</h2>
+      <h2 data-lang="en">Features</h2>
+      <div class="features" data-lang="tr">
+        <div class="feature"><b>4 oyun modu</b>Klasik, Süreli, Günlük Görev ve Bulmaca bölümleri.</div>
+        <div class="feature"><b>Zincirleme bombalar</b>Bombaları patlat, kombolarla puanını katla.</div>
+        <div class="feature"><b>Sürpriz kutusu</b>Oynadıkça dolar: buzlu, bombalı ve kilitli bloklar açılır, sonra ödül kutuları gelir.</div>
+        <div class="feature"><b>Güçlendiriciler</b>Çekiç, Karıştır, Geri Al ve Döndürme ile zor anlardan kurtul.</div>
+        <div class="feature"><b>Günlük ödüller</b>Her gün yeni görev ve hatırlatma, kaçırma!</div>
+        <div class="feature"><b>7 dil</b>Türkçe, English, Español, Deutsch, Français, Português, Italiano.</div>
+      </div>
+      <div class="features" data-lang="en">
+        <div class="feature"><b>4 game modes</b>Classic, Timed, Daily Challenge and Puzzle levels.</div>
+        <div class="feature"><b>Chain bombs</b>Blow up bombs and multiply your score with combos.</div>
+        <div class="feature"><b>Surprise box</b>Fills up as you play: unlock ice, bomb and locked blocks, then reward boxes.</div>
+        <div class="feature"><b>Power-ups</b>Hammer, Shuffle, Undo and Rotate get you out of tight spots.</div>
+        <div class="feature"><b>Daily rewards</b>A new challenge and a friendly reminder every day.</div>
+        <div class="feature"><b>7 languages</b>Türkçe, English, Español, Deutsch, Français, Português, Italiano.</div>
+      </div>
+    </section>
 
     <footer>
       <p>
@@ -82,7 +107,7 @@
         <span data-lang="tr">Destek:</span><span data-lang="en">Support:</span>
         <a href="mailto:tokanforge@gmail.com">tokanforge@gmail.com</a>
       </p>
-      <p>© 2026 Tokan Forge</p>
+      <p>© 2026 TOKAN FORGE</p>
     </footer>
   </div>
 </body>

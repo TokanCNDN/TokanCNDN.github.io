@@ -28,6 +28,8 @@
     var buttons = document.querySelectorAll(".langs button[data-l]");
     for (var i = 0; i < buttons.length; i++)
       buttons[i].className = buttons[i].getAttribute("data-l") === document.documentElement.lang ? "on" : "";
+    var tc = document.querySelector('meta[name="theme-color"]');
+    if (tc) tc.setAttribute("content", document.documentElement.dataset.theme === "light" ? "#f4f2ee" : "#090a0b");
     var tb = document.querySelector(".theme-btn");
     if (tb) {
       var light = document.documentElement.dataset.theme === "light";
